@@ -1,4 +1,12 @@
+<div align="center">
+
 # Поиск структур кластера B12: GFN2-xTB, r2SCAN-3c и NumFreq в ORCA 6.1
+
+![ORCA 6.1](https://img.shields.io/badge/ORCA-6.1-1f6feb?style=flat-square) ![GFN2-xTB](https://img.shields.io/badge/GFN2--xTB-8250df?style=flat-square) ![r2SCAN-3c](https://img.shields.io/badge/r2SCAN--3c-8250df?style=flat-square) ![NumFreq](https://img.shields.io/badge/NumFreq-8250df?style=flat-square) ![Python 3](https://img.shields.io/badge/Python-3-3776AB?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+[Результаты](#результаты) · [Что в репозитории](#что-в-репозитории) · [Настройки](#настройки) · [Как повторить](#как-повторить)
+
+</div>
 
 Скрипты и результаты поиска низкоэнергетических структур нейтрального кластера B12. Расчёт идёт в несколько этапов: набор стартовых геометрий оптимизируется на `GFN2-xTB`, из сошедшихся структур отбираются уникальные минимумы, они переоптимизируются на `r2SCAN-3c` и проверяются расчётом частот `NumFreq`.
 
